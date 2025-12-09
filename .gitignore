@@ -1,0 +1,23 @@
+# Ignore build artifacts
+bin/
+obj/
+**/publish/
+*.exe
+*.dll
+*.pdb
+*.user
+*.vs/
+.vscode/
+
+# Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+.nuget/
